@@ -1,0 +1,346 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#topbar{
+    margin: 0%;
+    padding: 0%;
+    position:fixed;
+    top:0%;
+    box-sizing: border-box;
+    width:100%;
+    height:70px;
+    background-color:#3d251e;
+    color:white; 
+    font-size:30px;
+    font-weight:bold;
+    z-index: 888;
+
+    NavDropdown{
+        color:white;
+    }
+}
+.navlinks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    gap: 100px;
+
+
+}
+
+#navbar {
+
+    width: 100%;
+    position:fixed;
+    top:0%;
+    height: 70px;
+    z-index: 888;
+    background-color: #3d251e;
+    font-size: 25px;
+    font-weight: bold;
+ 
+  
+}
+.me-auto{
+    /* gap:10rem; */
+    
+    span{
+    
+        display:flex;
+    justify-content: space-between;
+    }
+}
+ #lasticons{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:50px;
+
+        button{
+          color:white;
+          font-weight:bold;
+
+        }
+    }
+.weblogo {
+    color: red;
+    font-size: 50px;
+}
+
+.homeProduct {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+
+}
+
+.Signupfrom{
+    margin:auto;
+    padding:10px;
+    width:700px;
+   /* border:2px solid black; */
+}
+
+footer.footer {
+    background-color: #251001ef;
+    color: #fff;
+    /* padding-top: 3rem; */
+    /* padding-bottom: 2rem; */
+    animation: fadeInUp 1s ease-out;
+}
+
+footer.footer h5,
+footer.footer h6 {
+    color: #ff8000;
+}
+
+footer.footer p,
+footer.footer a {
+    font-size: 0.9rem;
+    /* line-height: 1.6; */
+    color: #ccc;
+    text-decoration: none;
+}
+
+footer.footer a:hover {
+    color: #ff8000;
+    text-decoration: underline;
+}
+footer{
+    
+.input-group .form-control {
+    border-radius: 0.25rem 0 0 0.25rem;
+    border: none;
+}
+
+.input-group .btn {
+    border-radius: 0 0.25rem 0.25rem 0;
+}
+
+.list-inline-item a {
+    background-color: #ff8000;
+    padding: 0.5rem;
+    border-radius: 50%;
+    margin: 0 0.2rem;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.list-inline-item a:hover {
+    transform: scale(1.1);
+    background-color: #e67300;
+}
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    footer.footer .row>div {
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group .form-control,
+    .input-group .btn {
+        width: 100%;
+        border-radius: 0.25rem;
+        margin-bottom: 0.5rem;
+    }
+}
+
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-form-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-form {
+  margin-bottom: 15px;
+}
+
+.login-button {
+  width: 100%;
+}
+
+/*###############  Blazer setions ############  */
+#basic-nav-dropdown{
+     color:white;
+}
+#basic-navbar-nav{
+    background:black;
+}
+#blazerdiv{
+    width:90%;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+}
+#watchesdiv{
+    width:95%;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+@media (max-width:800px){
+#carousal img {
+    height:500px;
+}
+}
+@media (max-width:550px){
+#carousal img {
+    height:400px;
+}
+}
+.payform{
+    width:70%;
+    margin:auto;
+    align-items:center;
+    /* text-align:center; */
+    border:1px solid green;
+    border-radius:30px;
+    padding:20px;
+}
+#banksname{
+    display:flex;
+    flex-wrap:wrap;
+
+}
+
+.upiicon{
+    img{
+        width:80px;
+        border-radius:50%;
+    }
+}
+
+.payment-method {
+            transition: all 0.3s ease;
+        }
+        .payment-method:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .payment-method.active {
+            border-color: #3b82f6;
+            background-color: #eff6ff;
+        }
+        .bank-logo {
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        .bank-logo:hover, .bank-logo.selected {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+        .card-input:focus {
+            box-shadow: 0 0 0 1px #3b82f6;
+        }
+.payment-page {
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    padding: 3rem 1rem;
+}
+
+.payment-container {
+    max-width: 768px;
+    margin: 0 auto;
+}
+
+.payment-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.payment-title {
+    font-size: 1.875rem;
+    font-weight: bold;
+    color: #111827;
+}
+
+.payment-subtitle {
+    margin-top: 0.5rem;
+    color: #4b5563;
+}
+
+.payment-success {
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    padding: 2rem;
+    text-align: center;
+}
+
+.success-icon {
+    width: 5rem;
+    height: 5rem;
+    background-color: #d1fae5;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.success-icon i {
+    font-size: 1.875rem;
+    color: #059669;
+}
+
+.success-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.success-message {
+    color: #4b5563;
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+    padding: 0.5rem 1.5rem;
+    background-color: #2563eb;
+}
