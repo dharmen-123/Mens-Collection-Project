@@ -4,8 +4,8 @@ import { useNavigate } from "react-router-dom";
 
 const Signup = () => {
   const [formData, setFormData] = useState({
-    firstName: "",
-    lastName: "",
+    firstname: "",
+    lastname: "",
     email: "",
     password: "",
   });
@@ -22,8 +22,8 @@ const Signup = () => {
 
   const validateForm = () => {
     let formErrors = {};
-    if (!formData.firstName) formErrors.firstName = "First name is required";
-    if (!formData.lastName) formErrors.lastName = "Last name is required";
+    if (!formData.firstname) formErrors.firstname = "First name is required";
+    if (!formData.lastname) formErrors.lastname = "Last name is required";
     if (!formData.email) {
       formErrors.email = "Email is required";
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
@@ -65,30 +65,28 @@ const Signup = () => {
                   <Form.Label>First name</Form.Label>
                   <Form.Control
                     type="text"
-                    name="firstName"
+                    name="firstname"
                     placeholder="First name"
-                    value={formData.firstName}
+                    value={formData.firstname}
                     onChange={handleChange}
-                    isInvalid={!!errors.firstName}
-                  />
-                  
+                    isInvalid={!!errors.firstname}
+                  />                  
                   <Form.Control.Feedback type="invalid">
-                    {errors.firstName}
+                    {errors.firstname}
                   </Form.Control.Feedback>
                 </Form.Group>
-
                 <Form.Group controlId="formLastName">
                   <Form.Label>Last name</Form.Label>
                   <Form.Control
                     type="text"
-                    name="lastName"
+                    name="lastname"
                     placeholder="Last name"
-                    value={formData.lastName}
+                    value={formData.lastname}
                     onChange={handleChange}
-                    isInvalid={!!errors.lastName}
+                    isInvalid={!!errors.lastname}
                   />
                   <Form.Control.Feedback type="invalid">
-                    {errors.lastName}
+                    {errors.lastname}
                   </Form.Control.Feedback>
                 </Form.Group>
 
