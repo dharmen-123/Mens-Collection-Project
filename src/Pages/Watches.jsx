@@ -9,8 +9,8 @@ import { addToCart } from '../cartSlice';
 import { ToastContainer, toast } from 'react-toastify';
  
 import w1 from "../Image/Watchess1.png";
-import w2 from "../Image/watchess2.png";
-import w3 from "../Image/watchess3.png";
+import w2 from "../Image/Watchess2.png";
+import w3 from "../Image/Watchess3.png";
 
 const Watches=()=>{
   const [mydata, setMydata] = useState([]);
