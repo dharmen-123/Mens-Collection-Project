@@ -1,5 +1,3 @@
-// import React from 'react'; 
-// import 'bootstrap/dist/css/bootstrap.min.css';
 import { FaPhoneAlt, FaEnvelope, FaFacebookF, FaGoogle, FaTwitter, FaInstagram } from 'react-icons/fa';
 import weblogo from "../Image/copy.png";
 const Footer = () => { 

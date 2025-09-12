@@ -22,7 +22,6 @@ const [wishlist, setWishlist] = useState({});
       console.log(response.data);
       setMydata(response.data);
     }
-
     useEffect(()=>{
         loadData();
     }, [])
@@ -58,7 +57,6 @@ const [wishlist, setWishlist] = useState({});
             </>
         )
     })
-
 
     return(
         <>
